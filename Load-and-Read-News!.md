@@ -1,4 +1,4 @@
-# Load and Read news from Newsapi.org!
+# Load and Read news from newsapi.org!
 
 Thank You for reading this wiki.
 
@@ -6,7 +6,7 @@ This is a simple application for store the news in a sqlite database and read so
 
 At first, please follow the installation instruction in the README.
 
-### How the main page looks like
+### How the home page looks like
 ![Main page](https://github.com/UmbWill/News/blob/master/Home.JPG)
 
 Enter the **apikey** of _newsapi.org_ in the input text field and press the "**Get News**" button. <br>
